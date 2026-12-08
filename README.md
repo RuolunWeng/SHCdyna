@@ -10,7 +10,7 @@ SHCdyna runs interactive Faust instruments on Android and iOS. A Faust DSP descr
 | --- | --- |
 | Android | Get the signed [Android 1.4.2 APK](https://github.com/RuolunWeng/SHCdyna/releases/tag/v1.4.2). Interpreter/MIR is the default; verified Wasmtime AOT is opt-in. OSC and bidirectional MIDI CC are available in both runtimes. |
 | iOS | Get SHCdyna 1.5.2 from the [App Store](https://apps.apple.com/app/shcdyna/id6504476288). iOS uses its interpreter. |
-| macOS and Windows | Get [Desktop Companion 1.4.0](https://github.com/RuolunWeng/SHCdyna/releases/tag/v1.4.0) to author, package, transfer, and manage Pieces. |
+| macOS and Windows | Get [SHCdyna Desktop 1.4.2](https://github.com/RuolunWeng/SHCdyna/releases/tag/v1.4.2) to author, package, transfer, and manage Pieces. |
 
 [English guide](https://github.com/RuolunWeng/SHCdyna/wiki/User-Guide-en-US) · [简体中文](https://github.com/RuolunWeng/SHCdyna/wiki/User-Guide-zh-CN) · [Français](https://github.com/RuolunWeng/SHCdyna/wiki/User-Guide-fr-FR) · [Technical manual](https://github.com/RuolunWeng/SHCdyna/wiki/Manual_EN)
 
